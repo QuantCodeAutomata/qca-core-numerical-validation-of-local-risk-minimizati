@@ -1,0 +1,11 @@
+{
+  "independent_CVA_direct": 0.18042308313574704,
+  "independent_CVA_twostep": 0.17583861092984748,
+  "independent_rel_error": 0.02540956581716803,
+  "moderate_CVA_direct": 0.19414790100790522,
+  "moderate_CVA_twostep": 0.17583861092984748,
+  "moderate_rel_error": 0.09430588733080311,
+  "strong_CVA_direct": 0.20509616899956848,
+  "strong_CVA_twostep": 0.17583861092984748,
+  "strong_rel_error": 0.14265287456266382
+}
